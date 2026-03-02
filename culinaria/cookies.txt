@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+obrigadeiroperfeito.com.br	TRUE	/	FALSE	1999999999	_lscache_vary	335e1223d02f33a14edd72828ba50328
+
